@@ -1,0 +1,455 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    
+}
+.navbar-1 h1{
+color: orangered;
+font-weight:800 ;
+font-size: 40px;
+}
+.navbar-2 a{
+    text-decoration: none;
+    color: black;
+    margin-right: 10px;
+    font-weight: 600;
+}
+.navbar-2 a:hover{
+    color: blue;
+}
+.active{
+    color: blue !important;
+}
+.navbar-3 button{
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    border: none;
+    font-weight: 600;
+}
+
+
+/* banner section  */
+.banner{
+    background-image: url("../images/slider-1.webp");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    margin-bottom: 80px;
+}
+.banner-text{
+    background-color: rgba(0, 0, 0, 0.422);
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.banner-text h1{
+    font-size: 60px;
+    font-weight: 800;
+    text-shadow: 2px 2px 2px rgb(37, 37, 37);
+}
+.banner-text p{
+   font-size: 18px;
+   font-weight: 700;
+   margin: 15px 0;
+   text-shadow: 2px 2px 2px rgb(37, 37, 37);
+}
+.banner-text button{
+   background-color: orangered;
+   color: white;
+   border-radius: 5px;
+   padding: 20px 30px;
+   border: none;
+}
+
+/* about section  */
+.about-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+.about-left, .about-right{
+    width: 40%;
+}
+.about-inner-section {
+    display: flex;
+    gap: 20px;
+}
+
+/* service section  */
+.service-text h1{
+    font-size: 36px;
+    font-weight: 700;
+}
+.service-text h1 span{
+   color: orangered;
+}
+.service-text{
+    text-align: center;
+}
+.service-card{
+    border: 1px solid rgb(199, 199, 199);
+    height: 250px;
+    width: 300px;
+    transition-duration: 1s;
+    
+
+}
+.service-card-overlay{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    transition-duration: 1s;
+    height: 100%;
+}
+.service-card:hover .service-card-overlay{
+    background-color: rgba(0, 0, 0, 0.429);
+}
+.service-card h5{
+    margin: 20px 0;
+    font-size: 20px;
+}
+.service-cards-section{
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    gap: 40px;
+    margin-top: 40px;
+}
+.service-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 80px;
+}
+.service-icon{
+    background-color: orangered;
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition-duration: 1s;
+}
+.scard1:hover{
+    background-image: url("../images/service-1.webp");
+    backdrop-filter: brightness(0.6);
+    color: white;
+}
+.scard2:hover{
+    background-image: url("../images/service-2.webp");
+    backdrop-filter: brightness(0.6);
+    color: white;
+}
+.scard3:hover{
+    background-image: url("../images/service-3.webp");
+    backdrop-filter: brightness(0.6);
+    color: white;
+}
+.scard4:hover{
+    background-image: url("../images/service-4.webp");
+    backdrop-filter: brightness(0.6);
+    color: white;
+}
+.scard5:hover{
+    background-image: url("../images/service-5.webp");
+    backdrop-filter: brightness(0.6);
+    color: white;
+}
+.scard6:hover{
+    background-image: url("../images/service-6.webp");
+    backdrop-filter: brightness(0.6);
+    color: white;
+}
+.service-card:hover .service-icon{
+    background-color: white;
+    color: orangered;
+    transform: scale(1.3);
+}
+
+/* process section  */
+.process-section{
+    
+    background-image: url("../images/bg-1.webp");
+    margin-bottom: 80px;
+  
+}
+.process-overlay{
+    background-color: rgba(0, 0, 0, 0.598);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 0;
+    color: white;
+}
+.process-text h1{
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.process-text h1 span{
+   color: orangered;
+}
+.process-card{
+    background-color: white;
+    border-radius: 10px;
+    height: 150px;
+    width: 250px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.process-icon{
+    color: orangered;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.process-cards-section{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+
+/* project section  */
+.project-card{
+    height: 250px;
+    width: 300px;
+    background-size: cover;
+    background-position: center;
+}
+.pcard1{
+    background-image: url("../images/project-1.webp");
+}
+.pcard2{
+    background-image: url("../images/project-2.webp");
+}
+.pcard3{
+    background-image: url("../images/project-3.webp");
+}
+.pcard4{
+    background-image: url("../images/project-4.webp");
+}
+.pcard5{
+    background-image: url("../images/project-5.webp");
+}
+.pcard6{
+    background-image: url("../images/project-6.webp");
+}
+.pcard7{
+    background-image: url("../images/project-7.webp");
+}
+.pcard8{
+    background-image: url("../images/project-8.webp");
+}
+.pcard9{
+    background-image: url("../images/project-9.webp");
+}
+.project-images{
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: center;
+    gap: 40px;
+    width: 80%;
+}
+.project-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.project-text{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.project-card-hover{
+    background-color: rgba(0, 0, 0, 0.546);
+    color: white;
+    border: 5px solid orangered;
+    height: 100%;
+   
+    flex-direction: column;
+    justify-content: end;
+    padding: 20px;
+    display: none;
+
+}
+.project-card:hover .project-card-hover{
+    display: flex;
+}
+.project-section button{
+    height: 60px;
+    width: 120px;
+    background-color: rgb(21, 21, 46);
+    color: white;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+}
+.project-section{
+    margin-bottom: 100px;
+}
+
+/* company section  */
+.company-section{
+    border: 5px solid rgb(21, 21, 46);
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+    margin: auto;
+    margin-bottom: 80px;
+}
+.company-section img{
+    filter: grayscale(100%);
+}
+.company-section img:hover{
+    filter: grayscale(0);
+    cursor: pointer;
+}
+
+/* news section  */
+.news-text{
+    text-align: center;
+}
+.news-cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+.news-img img{
+    width: 100%;
+    transition-duration: 1s;
+}
+.news-img img:hover{
+   transform: scale(1.1);
+}
+.news-card{
+    width: 25%;
+    overflow: hidden;
+}
+.news-img{
+    overflow: hidden;
+    height: 250px;
+    display: block;
+}
+
+/* footer section  */
+footer{
+    background-color: rgb(21, 21, 46);
+    color: white;
+    padding: 60px 100px;
+}
+.footer-1{
+    display: flex;
+    justify-content: space-between;
+}
+.foot-1 h3{
+    color: orangered;
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.foot-2 h3, .foot-3 h3, .foot-4 h3{
+    
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.ficon{
+    background-color: red;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot1-icons{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+.ficon1{
+    background-color: #172554;
+}
+.ficon2{
+    background-color: #1C64F2;
+}
+.ficon3{
+    background-color: #E02424;
+}
+.ficon4{
+    background-color: #1A56DB;
+}
+
+.foot-2 a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.foot-1, .foot-2, .foot-3, .foot-4{
+    width: 22%;
+}
+.foot-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer hr{
+    margin: 40px 0;
+}
+footer>p{
+   text-align: center;
+}
+.foot-3 p{
+    margin-bottom: 15px;
+}
+.foot-4 input{
+    padding: 10px 5px;
+    
+}
+
+.foot-4 button{
+    background-color: orangered;
+    padding: 15px 25px;
+    color: white;
+    margin-top: 10px;
+    border: none;
+    
+   
+    
+}
